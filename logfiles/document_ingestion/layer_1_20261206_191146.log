@@ -1,0 +1,195 @@
+2026-12-06 19:11:46,863 | INFO | <module> | Session started | python=3.14.2 | os=Windows-11-10.0.26300-SP0 | log_file=C:\Users\gopal\OneDrive\Desktop\python\project-6\logfiles\document_ingestion\layer_1_20261206_191146.log
+2026-12-06 19:11:46,863 | INFO | <module> | Loading embedding model: BAAI/bge-small-en-v1.5
+2026-12-06 19:11:46,864 | INFO | __init__ | No device provided, using cpu
+2026-12-06 19:11:47,117 | DEBUG | trace | connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=None socket_options=None
+2026-12-06 19:11:47,240 | DEBUG | trace | connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002590206BCB0>
+2026-12-06 19:11:47,242 | DEBUG | trace | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000025901F44DD0> server_hostname='huggingface.co' timeout=None
+2026-12-06 19:11:47,298 | DEBUG | trace | start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002590208B610>
+2026-12-06 19:11:47,298 | DEBUG | trace | send_request_headers.started request=<Request [b'GET']>
+2026-12-06 19:11:47,298 | DEBUG | trace | send_request_headers.complete
+2026-12-06 19:11:47,298 | DEBUG | trace | send_request_body.started request=<Request [b'GET']>
+2026-12-06 19:11:47,298 | DEBUG | trace | send_request_body.complete
+2026-12-06 19:11:47,298 | DEBUG | trace | receive_response_headers.started request=<Request [b'GET']>
+2026-12-06 19:11:47,710 | DEBUG | trace | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 06 Dec 2026 13:41:48 GMT'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"2464b-WDHHY6LOaVhuDXJmHgbokel67V8"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b15661c-12d6974d750e438d5b19e63c;991555c5-0f1f-429f-939a-48cdbba88230'), (b'RateLimit', b'"api";r=499;t=92'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 8d45f13b916236a35890cc301b7c7450.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'DEL54-P7'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'JvjcR2PcbXg1kN01EN6A10XosNxtmtl2Irk87v_DoJj73_0zOwSbMA=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+2026-12-06 19:11:47,711 | INFO | _send_single_request | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5 "HTTP/1.1 200 OK"
+2026-12-06 19:11:47,711 | DEBUG | trace | receive_response_body.started request=<Request [b'GET']>
+2026-12-06 19:11:47,723 | DEBUG | trace | receive_response_body.complete
+2026-12-06 19:11:47,723 | DEBUG | trace | response_closed.started
+2026-12-06 19:11:47,723 | DEBUG | trace | response_closed.complete
+2026-12-06 19:11:47,730 | INFO | _load_modules | Loading SentenceTransformer model from BAAI/bge-small-en-v1.5.
+2026-12-06 19:11:48,118 | DEBUG | trace | send_request_headers.started request=<Request [b'GET']>
+2026-12-06 19:11:48,118 | DEBUG | trace | send_request_headers.complete
+2026-12-06 19:11:48,118 | DEBUG | trace | send_request_body.started request=<Request [b'GET']>
+2026-12-06 19:11:48,118 | DEBUG | trace | send_request_body.complete
+2026-12-06 19:11:48,118 | DEBUG | trace | receive_response_headers.started request=<Request [b'GET']>
+2026-12-06 19:11:48,476 | DEBUG | trace | receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'64'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 06 Dec 2026 13:41:49 GMT'), (b'ETag', b'W/"40-09f9IAqP13xarAhQxFS2W8rvRkM"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b15661d-3dc5bfa6553ead0e17842344;46707bbe-3873-42e6-93bb-c6a069ad40b6'), (b'RateLimit', b'"api";r=498;t=91'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'EntryNotFound'), (b'X-Error-Message', b'additional_chat_templates does not exist on "main"'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 8d45f13b916236a35890cc301b7c7450.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'DEL54-P7'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'n1-8MAkwGdhqky4eNBlEHj9i0iiiTeM0asNlNctypyt0WKzAZ-DIuw=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+2026-12-06 19:11:48,476 | INFO | _send_single_request | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-06 19:11:48,476 | DEBUG | trace | receive_response_body.started request=<Request [b'GET']>
+2026-12-06 19:11:48,476 | DEBUG | trace | receive_response_body.complete
+2026-12-06 19:11:48,477 | DEBUG | trace | response_closed.started
+2026-12-06 19:11:48,477 | DEBUG | trace | response_closed.complete
+2026-12-06 19:11:48,478 | DEBUG | trace | send_request_headers.started request=<Request [b'GET']>
+2026-12-06 19:11:48,478 | DEBUG | trace | send_request_headers.complete
+2026-12-06 19:11:48,478 | DEBUG | trace | send_request_body.started request=<Request [b'GET']>
+2026-12-06 19:11:48,478 | DEBUG | trace | send_request_body.complete
+2026-12-06 19:11:48,478 | DEBUG | trace | receive_response_headers.started request=<Request [b'GET']>
+2026-12-06 19:11:48,796 | DEBUG | trace | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 06 Dec 2026 13:41:49 GMT'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"8c2-+B357tswuSDPZQJ4PcEV7JZlfTw"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b15661d-66570c294182ae10523d582a;a8f34b56-671c-4bb0-9ead-de16dacc6c87'), (b'RateLimit', b'"api";r=497;t=91'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 8d45f13b916236a35890cc301b7c7450.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'DEL54-P7'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'jVREheBQmht_H06irw54t81UI_w_SIS983I5gOYIkS7WzE9FTbURdQ=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+2026-12-06 19:11:48,796 | INFO | _send_single_request | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-06 19:11:48,796 | DEBUG | trace | receive_response_body.started request=<Request [b'GET']>
+2026-12-06 19:11:48,797 | DEBUG | trace | receive_response_body.complete
+2026-12-06 19:11:48,797 | DEBUG | trace | response_closed.started
+2026-12-06 19:11:48,797 | DEBUG | trace | response_closed.complete
+2026-12-06 19:11:48,836 | DEBUG | __init__ | Active modality config: {'text': {'method': 'forward', 'method_output_name': 'last_hidden_state'}}
+2026-12-06 19:11:48,840 | DEBUG | trace | send_request_headers.started request=<Request [b'HEAD']>
+2026-12-06 19:11:48,840 | DEBUG | trace | send_request_headers.complete
+2026-12-06 19:11:48,840 | DEBUG | trace | send_request_body.started request=<Request [b'HEAD']>
+2026-12-06 19:11:48,840 | DEBUG | trace | send_request_body.complete
+2026-12-06 19:11:48,840 | DEBUG | trace | receive_response_headers.started request=<Request [b'HEAD']>
+2026-12-06 19:11:49,116 | DEBUG | trace | receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'text/plain; charset=utf-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 06 Dec 2026 13:41:50 GMT'), (b'ETag', b'W/"f-mY2VvLxuxB7KhsoOdQTlMTccuAQ"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b15661e-550884b54a8cbd6b0092e8f4;809e249b-d588-457f-a607-40583912fcbc'), (b'RateLimit', b'"resolvers";r=2999;t=90'), (b'RateLimit-Policy', b'"fixed window";"resolvers";q=3000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Repo-Commit', b'5c38ec7c405ec4b44b94cc5a9bb96e735b38267a'), (b'Accept-Ranges', b'bytes'), (b'X-HF-Warning', b'unauthenticated; Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.'), (b'X-Hub-Cache', b'MISS'), (b'X-Error-Code', b'EntryNotFound'), (b'X-Error-Message', b'Entry not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 8d45f13b916236a35890cc301b7c7450.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'DEL54-P7'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'QLDPQ5nmsbFPZzb5_HE2yRyzIO6lsHlgHGY0LHCNejlQ0x0YpzD1Sw=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+2026-12-06 19:11:49,116 | INFO | _send_single_request | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-06 19:11:49,117 | DEBUG | trace | receive_response_body.started request=<Request [b'HEAD']>
+2026-12-06 19:11:49,117 | DEBUG | trace | receive_response_body.complete
+2026-12-06 19:11:49,117 | DEBUG | trace | response_closed.started
+2026-12-06 19:11:49,117 | DEBUG | trace | response_closed.complete
+2026-12-06 19:11:49,117 | WARNING | _warn_on_warning_headers | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-06 19:11:49,118 | DEBUG | load_file_path | Could not load 'config.json' from 'BAAI/bge-small-en-v1.5': 404 Client Error. (Request ID: Root=1-6b15661e-550884b54a8cbd6b0092e8f4;809e249b-d588-457f-a607-40583912fcbc)
+
+Entry Not Found for url: https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/2_Normalize/config.json.
+2026-12-06 19:11:49,120 | INFO | <module> | Model loaded in 2.26s | embedding_dim=384 | max_seq_length=512
+2026-12-06 19:11:51,675 | INFO | get_connection | Database connection established
+2026-12-06 19:11:52,944 | INFO | create_tables | Tables ready | tables=documents,chunks
+2026-12-06 19:11:53,247 | INFO | describe | Describing index 'document-embendings'
+2026-12-06 19:11:53,257 | DEBUG | trace | connect_tcp.started host='api.pinecone.io' port=443 local_address=None timeout=30.0 socket_options=[(65535, 8, 1), (6, 1, 1)]
+2026-12-06 19:11:53,328 | DEBUG | trace | connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002590B1991D0>
+2026-12-06 19:11:53,328 | DEBUG | trace | start_tls.started ssl_context=<ssl.SSLContext object at 0x000002590AC2C1F0> server_hostname='api.pinecone.io' timeout=30.0
+2026-12-06 19:11:53,371 | DEBUG | trace | start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002590342EFD0>
+2026-12-06 19:11:53,372 | DEBUG | trace | send_request_headers.started request=<Request [b'GET']>
+2026-12-06 19:11:53,372 | DEBUG | trace | send_request_headers.complete
+2026-12-06 19:11:53,372 | DEBUG | trace | send_request_body.started request=<Request [b'GET']>
+2026-12-06 19:11:53,372 | DEBUG | trace | send_request_body.complete
+2026-12-06 19:11:53,372 | DEBUG | trace | receive_response_headers.started request=<Request [b'GET']>
+2026-12-06 19:11:54,876 | DEBUG | trace | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'content-type', b'application/json'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-origin', b'*'), (b'access-control-expose-headers', b'*'), (b'x-pinecone-api-version', b'2026-07'), (b'x-cloud-trace-context', b'890124565a9f13f4c731659781c32204'), (b'date', b'Sun, 06 Dec 2026 13:41:55 GMT'), (b'server', b'Google Frontend'), (b'Content-Length', b'515'), (b'Via', b'1.1 google'), (b'Alt-Svc', b'h3=":443"; ma=2592000')])
+2026-12-06 19:11:54,877 | INFO | _send_single_request | HTTP Request: GET https://api.pinecone.io/indexes/document-embendings "HTTP/1.1 200 OK"
+2026-12-06 19:11:54,877 | DEBUG | trace | receive_response_body.started request=<Request [b'GET']>
+2026-12-06 19:11:54,877 | DEBUG | trace | receive_response_body.complete
+2026-12-06 19:11:54,877 | DEBUG | trace | response_closed.started
+2026-12-06 19:11:54,877 | DEBUG | trace | response_closed.complete
+2026-12-06 19:11:54,879 | DEBUG | describe | Described index 'document-embendings' (host=https://document-embendings-zb6n6se.svc.aped-4627-b74a.pinecone.io)
+2026-12-06 19:11:55,136 | INFO | __init__ | Index client created for host https://document-embendings-zb6n6se.svc.aped-4627-b74a.pinecone.io
+2026-12-06 19:11:55,137 | INFO | describe_index_stats | Describing index stats
+2026-12-06 19:11:55,137 | DEBUG | trace | connect_tcp.started host='document-embendings-zb6n6se.svc.aped-4627-b74a.pinecone.io' port=443 local_address=None timeout=30.0 socket_options=[(65535, 8, 1), (6, 1, 1)]
+2026-12-06 19:11:55,515 | DEBUG | trace | connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002590342F100>
+2026-12-06 19:11:55,515 | DEBUG | trace | start_tls.started ssl_context=<ssl.SSLContext object at 0x000002590AC2EA90> server_hostname='document-embendings-zb6n6se.svc.aped-4627-b74a.pinecone.io' timeout=30.0
+2026-12-06 19:11:56,119 | DEBUG | trace | start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000025903497BF0>
+2026-12-06 19:11:56,120 | DEBUG | trace | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 19:11:56,120 | DEBUG | trace | send_request_headers.complete
+2026-12-06 19:11:56,120 | DEBUG | trace | send_request_body.started request=<Request [b'POST']>
+2026-12-06 19:11:56,120 | DEBUG | trace | send_request_body.complete
+2026-12-06 19:11:56,120 | DEBUG | trace | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 19:11:56,423 | DEBUG | trace | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 06 Dec 2026 13:41:57 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'150'), (b'Connection', b'keep-alive'), (b'x-pinecone-request-latency-ms', b'40'), (b'x-envoy-upstream-service-time', b'41'), (b'x-pinecone-response-duration-ms', b'42'), (b'grpc-status', b'0'), (b'server', b'envoy')])
+2026-12-06 19:11:56,423 | DEBUG | trace | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 19:11:56,423 | DEBUG | trace | receive_response_body.complete
+2026-12-06 19:11:56,423 | DEBUG | trace | response_closed.started
+2026-12-06 19:11:56,423 | DEBUG | trace | response_closed.complete
+2026-12-06 19:11:56,424 | INFO | get_pinecone_index | Pinecone connection established | index=document-embendings
+2026-12-06 19:11:56,424 | INFO | layer_1 | layer_1 started | files=['C:\\Users\\gopal\\OneDrive\\Desktop\\python\\hunter\\structure.txt']
+2026-12-06 19:11:56,424 | INFO | document_partition | Partitioning started | file_count=1
+2026-12-06 19:11:57,023 | DEBUG | from_bytes | Encoding detection: ascii is most likely the one.
+2026-12-06 19:11:57,461 | DETAIL | detail | Not narrative. Text does not contain a verb:
+
+Project : Hunter Goal : connect market demand with providers.
+2026-12-06 19:11:57,765 | INFO | document_partition | Partitioned | file=C:\Users\gopal\OneDrive\Desktop\python\hunter\structure.txt | extension=.txt | size_bytes=6162 | elements=7 | total_chars=5976 | categories={'Title': 1, 'NarrativeText': 6} | time=1.34s
+2026-12-06 19:11:57,765 | INFO | document_partition | Partitioning finished | files_requested=1 | files_succeeded=1
+2026-12-06 19:11:57,765 | DEBUG | document_cleaning | Cleaned text | chars_before=61 | chars_after=61 | chars_removed=0
+2026-12-06 19:11:57,766 | DEBUG | document_cleaning | Cleaned text | chars_before=1829 | chars_after=1829 | chars_removed=0
+2026-12-06 19:11:57,766 | DEBUG | document_cleaning | Cleaned text | chars_before=731 | chars_after=731 | chars_removed=0
+2026-12-06 19:11:57,766 | DEBUG | document_cleaning | Cleaned text | chars_before=1638 | chars_after=1638 | chars_removed=0
+2026-12-06 19:11:57,766 | DEBUG | document_cleaning | Cleaned text | chars_before=586 | chars_after=584 | chars_removed=2
+2026-12-06 19:11:57,766 | DEBUG | document_cleaning | Cleaned text | chars_before=685 | chars_after=684 | chars_removed=1
+2026-12-06 19:11:57,766 | DEBUG | document_cleaning | Cleaned text | chars_before=446 | chars_after=446 | chars_removed=0
+2026-12-06 19:11:57,766 | INFO | layer_1 | Cleaning summary | chars_before=5976 | chars_after=5973 | chars_removed=3 | reduction=0.05%
+2026-12-06 19:11:57,767 | INFO | return_chunks | Chunking done | chunk_groups=16 | total_chunks=16 | min_chars=61 | max_chars=500 | avg_chars=372.8
+2026-12-06 19:11:58,664 | INFO | insert_document | Document stored | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | filename=structure.txt | status=processing
+2026-12-06 19:11:59,632 | INFO | insert_chunk | Chunk stored | chunk_id=9145bb52-0be3-40b3-a608-cb7769a7e8c0 | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=0 | chars=61
+2026-12-06 19:12:00,642 | INFO | insert_chunk | Chunk stored | chunk_id=d27d57c6-deb2-429e-9f59-c1ea6dc04ac5 | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=1 | chars=496
+2026-12-06 19:12:01,595 | INFO | insert_chunk | Chunk stored | chunk_id=c8d3a8c0-162e-45db-bcff-9dda969890de | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=2 | chars=499
+2026-12-06 19:12:02,561 | INFO | insert_chunk | Chunk stored | chunk_id=4d8a0d06-1fa6-4d32-9c2a-8d3dc167fe4f | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=3 | chars=497
+2026-12-06 19:12:03,473 | INFO | insert_chunk | Chunk stored | chunk_id=a9dc68fa-9478-471b-8461-f55472ae869c | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=4 | chars=334
+2026-12-06 19:12:04,482 | INFO | insert_chunk | Chunk stored | chunk_id=2e92dbb7-39ad-4a0e-98bc-31dbfb099550 | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=5 | chars=493
+2026-12-06 19:12:05,441 | INFO | insert_chunk | Chunk stored | chunk_id=acb13816-1b14-42b9-99cf-4d18aa13b1fb | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=6 | chars=237
+2026-12-06 19:12:06,395 | INFO | insert_chunk | Chunk stored | chunk_id=47fe8f02-446f-46da-bbbb-9831ebd220be | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=7 | chars=498
+2026-12-06 19:12:07,354 | INFO | insert_chunk | Chunk stored | chunk_id=02f1646d-c5a7-4a0c-8b20-41a5932de8cc | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=8 | chars=500
+2026-12-06 19:12:08,315 | INFO | insert_chunk | Chunk stored | chunk_id=7e07ed8b-a035-4733-b54d-a9c0903099a7 | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=9 | chars=494
+2026-12-06 19:12:09,275 | INFO | insert_chunk | Chunk stored | chunk_id=a83bfa2f-3eb4-411f-9aaa-8ddc00d25efd | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=10 | chars=143
+2026-12-06 19:12:10,185 | INFO | insert_chunk | Chunk stored | chunk_id=dbc5bea7-91e6-4851-91ce-62cd428df26d | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=11 | chars=498
+2026-12-06 19:12:11,195 | INFO | insert_chunk | Chunk stored | chunk_id=e0661951-e3a1-4094-b9f9-4e18b1ff0242 | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=12 | chars=85
+2026-12-06 19:12:12,155 | INFO | insert_chunk | Chunk stored | chunk_id=28dff40a-3327-4927-b91e-5f01b815866f | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=13 | chars=497
+2026-12-06 19:12:13,115 | INFO | insert_chunk | Chunk stored | chunk_id=8761c414-0dd2-4fd7-974c-63c620b467c4 | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=14 | chars=186
+2026-12-06 19:12:14,074 | INFO | insert_chunk | Chunk stored | chunk_id=3679cfb6-f6a8-40f7-89a5-2308bbd89458 | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | chunk_index=15 | chars=446
+2026-12-06 19:12:14,074 | INFO | store_document | Store summary | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | stored=16 | skipped_empty=0 | failed=0 | has_hash=True
+2026-12-06 19:12:14,075 | ERROR | generate_embendings | Error generating embeddings: 'str' object has no attribute 'text'
+Traceback (most recent call last):
+  File "C:\Users\gopal\OneDrive\Desktop\python\project-6\document_collection.py", line 132, in generate_embendings
+    embeddings.append(model.encode(ch.text, convert_to_numpy=False))
+                                   ^^^^^^^
+AttributeError: 'str' object has no attribute 'text'
+2026-12-06 19:12:14,075 | ERROR | layer_1 | Embedding/upsert failed | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9
+Traceback (most recent call last):
+  File "C:\Users\gopal\OneDrive\Desktop\python\project-6\document_collection.py", line 172, in layer_1
+    db.store_embeddings(index, chunk_ids, embeddings)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gopal\OneDrive\Desktop\python\project-6\database.py", line 229, in store_embeddings
+    raise ValueError(f"Length mismatch | chunk_ids={len(chunk_ids)} embeddings={len(embeddings)}")
+ValueError: Length mismatch | chunk_ids=16 embeddings=0
+2026-12-06 19:12:15,035 | INFO | update_document_status | Document status updated | document_id=e7b9d11e-73ae-4c24-b421-23f47b853bb9 | status=failed
+2026-12-06 19:12:15,035 | INFO | layer_1 | layer_1 finished | documents=1 | indexed=0 | total_time=18.61s
+2026-12-06 19:12:15,035 | INFO | close_connection | Database connection closed
+2026-12-06 19:12:15,285 | INFO | describe | Describing index 'document-embendings'
+2026-12-06 19:12:15,285 | DEBUG | trace | connect_tcp.started host='api.pinecone.io' port=443 local_address=None timeout=30.0 socket_options=[(65535, 8, 1), (6, 1, 1)]
+2026-12-06 19:12:15,384 | DEBUG | trace | connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002590E01DF20>
+2026-12-06 19:12:15,384 | DEBUG | trace | start_tls.started ssl_context=<ssl.SSLContext object at 0x000002594A6CF570> server_hostname='api.pinecone.io' timeout=30.0
+2026-12-06 19:12:15,424 | DEBUG | trace | start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002590E01E030>
+2026-12-06 19:12:15,425 | DEBUG | trace | send_request_headers.started request=<Request [b'GET']>
+2026-12-06 19:12:15,425 | DEBUG | trace | send_request_headers.complete
+2026-12-06 19:12:15,425 | DEBUG | trace | send_request_body.started request=<Request [b'GET']>
+2026-12-06 19:12:15,425 | DEBUG | trace | send_request_body.complete
+2026-12-06 19:12:15,425 | DEBUG | trace | receive_response_headers.started request=<Request [b'GET']>
+2026-12-06 19:12:16,661 | DEBUG | trace | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'content-type', b'application/json'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-origin', b'*'), (b'access-control-expose-headers', b'*'), (b'x-pinecone-api-version', b'2026-07'), (b'x-cloud-trace-context', b'2b34582e47eea915da172bb2a1a7f5ba'), (b'date', b'Sun, 06 Dec 2026 13:42:17 GMT'), (b'server', b'Google Frontend'), (b'Content-Length', b'515'), (b'Via', b'1.1 google'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000')])
+2026-12-06 19:12:16,661 | INFO | _send_single_request | HTTP Request: GET https://api.pinecone.io/indexes/document-embendings "HTTP/1.1 200 OK"
+2026-12-06 19:12:16,661 | DEBUG | trace | receive_response_body.started request=<Request [b'GET']>
+2026-12-06 19:12:16,661 | DEBUG | trace | receive_response_body.complete
+2026-12-06 19:12:16,661 | DEBUG | trace | response_closed.started
+2026-12-06 19:12:16,661 | DEBUG | trace | response_closed.complete
+2026-12-06 19:12:16,661 | DEBUG | describe | Described index 'document-embendings' (host=https://document-embendings-zb6n6se.svc.aped-4627-b74a.pinecone.io)
+2026-12-06 19:12:16,930 | INFO | __init__ | Index client created for host https://document-embendings-zb6n6se.svc.aped-4627-b74a.pinecone.io
+2026-12-06 19:12:16,931 | INFO | describe_index_stats | Describing index stats
+2026-12-06 19:12:16,932 | DEBUG | trace | connect_tcp.started host='document-embendings-zb6n6se.svc.aped-4627-b74a.pinecone.io' port=443 local_address=None timeout=30.0 socket_options=[(65535, 8, 1), (6, 1, 1)]
+2026-12-06 19:12:17,275 | DEBUG | trace | connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002590DFFAF50>
+2026-12-06 19:12:17,276 | DEBUG | trace | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000025905154820> server_hostname='document-embendings-zb6n6se.svc.aped-4627-b74a.pinecone.io' timeout=30.0
+2026-12-06 19:12:17,915 | DEBUG | trace | start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002590DFFAC50>
+2026-12-06 19:12:17,915 | DEBUG | trace | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 19:12:17,916 | DEBUG | trace | send_request_headers.complete
+2026-12-06 19:12:17,916 | DEBUG | trace | send_request_body.started request=<Request [b'POST']>
+2026-12-06 19:12:17,916 | DEBUG | trace | send_request_body.complete
+2026-12-06 19:12:17,916 | DEBUG | trace | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 19:12:18,235 | DEBUG | trace | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 06 Dec 2026 13:42:19 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'150'), (b'Connection', b'keep-alive'), (b'x-pinecone-request-latency-ms', b'8'), (b'x-envoy-upstream-service-time', b'4'), (b'x-pinecone-response-duration-ms', b'10'), (b'grpc-status', b'0'), (b'server', b'envoy')])
+2026-12-06 19:12:18,235 | DEBUG | trace | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 19:12:18,235 | DEBUG | trace | receive_response_body.complete
+2026-12-06 19:12:18,235 | DEBUG | trace | response_closed.started
+2026-12-06 19:12:18,235 | DEBUG | trace | response_closed.complete
+2026-12-06 19:12:18,235 | INFO | get_pinecone_index | Pinecone connection established | index=document-embendings
+2026-12-06 19:12:18,236 | INFO | describe_index_stats | Describing index stats
+2026-12-06 19:12:18,236 | DEBUG | trace | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 19:12:18,236 | DEBUG | trace | send_request_headers.complete
+2026-12-06 19:12:18,236 | DEBUG | trace | send_request_body.started request=<Request [b'POST']>
+2026-12-06 19:12:18,236 | DEBUG | trace | send_request_body.complete
+2026-12-06 19:12:18,236 | DEBUG | trace | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 19:12:18,555 | DEBUG | trace | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 06 Dec 2026 13:42:19 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'150'), (b'Connection', b'keep-alive'), (b'x-pinecone-request-latency-ms', b'44'), (b'x-envoy-upstream-service-time', b'45'), (b'x-pinecone-response-duration-ms', b'46'), (b'grpc-status', b'0'), (b'server', b'envoy')])
+2026-12-06 19:12:18,557 | DEBUG | trace | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 19:12:18,557 | DEBUG | trace | receive_response_body.complete
+2026-12-06 19:12:18,557 | DEBUG | trace | response_closed.started
+2026-12-06 19:12:18,558 | DEBUG | trace | response_closed.complete
+2026-12-06 19:12:20,473 | INFO | get_connection | Database connection established
+2026-12-06 19:12:21,438 | INFO | close_connection | Database connection closed
+2026-12-06 19:12:21,439 | DEBUG | trace | close.started
+2026-12-06 19:12:21,439 | DEBUG | trace | close.complete

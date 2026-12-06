@@ -6,10 +6,28 @@ import logging
 import psycopg2
 from psycopg2.extras import Json
 from dotenv import load_dotenv
-from pinecone import Pinecone
+from pinecone import Pinecone, ServerlessSpec
 
 load_dotenv()
 logger = logging.getLogger("logfiles/document_ingestion")
+
+pc = Pinecone(
+    api_key=os.getenv("PDATABASE_URL")
+)
+
+INDEX_NAME = "embendings"
+
+if not pc.has_index(INDEX_NAME):
+    pc.create_index(
+        name=INDEX_NAME,
+        dimension=384,
+        metric="cosine",
+        spec=ServerlessSpec(
+            cloud="aws",
+            region="us-east-1"
+        )
+    )
+
 
 def get_connection():
     try:
@@ -216,12 +234,11 @@ def store_document(connection, file_path, chunk_group):
 
 def get_pinecone_index():
     api_key = os.getenv("PDATABASE_URL")
-    index_name = os.getenv("INDEX")
-    if not api_key or not index_name:
+    if not api_key or not INDEX_NAME:
         raise ValueError("PDATABASE_URL or INDEX is not set in .env")
-    index = Pinecone(api_key=api_key).Index(index_name)
+    index = Pinecone(api_key=api_key).Index(INDEX_NAME)
     index.describe_index_stats()  
-    logger.info(f"Pinecone connection established | index={index_name}")
+    logger.info(f"Pinecone connection established | index={INDEX_NAME}")
     return index
 
 def store_embeddings(index, chunk_ids, embeddings, batch_size=100):
