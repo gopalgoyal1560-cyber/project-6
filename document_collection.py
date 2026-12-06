@@ -162,13 +162,14 @@ def layer_1(files:list):
         embendings_list = []
         for e, f in zip(elements, files):
             chunks = return_chunks(e)
-            if not chunks:
+            if chunks == "":
                 continue
+            all_chunks.append(chunks)
             document_id, chunk_ids, texts = db.store_document(connection, f, chunks)
             if not document_id or not chunk_ids:
                 continue
             try:
-                embeddings = generate_embendings(texts)
+                embeddings = generate_embendings(chunks)
                 db.store_embeddings(index, chunk_ids, embeddings)
                 db.update_document_status(connection, document_id, "completed")
                 all_chunks.append(chunks)
@@ -188,7 +189,17 @@ def layer_1(files:list):
 
 if __name__ == "__main__":
     try:
-        elements,chunks,embendings_list = layer_1(["C:\\Users\\gopal\\Downloads\\Evidence_Grounded_Research_Agent_Project_Brief.html"])
+        elements,chunks,embendings_list = layer_1(["C:\\Users\\gopal\\OneDrive\\Desktop\\python\\hunter\\structure.txt"])
+        index = db.get_pinecone_index()
+        print(index.describe_index_stats())   # total_vector_count
+
+        conn = db.get_connection()
+        with conn.cursor() as cur:
+            cur.execute("SELECT status, COUNT(*) FROM documents GROUP BY status")
+            print(cur.fetchall())             # want 'completed', not 'processing' or 'failed'
+            cur.execute("SELECT COUNT(*) FROM chunks")
+            print(cur.fetchone())             # should equal total_vector_count
+            db.close_connection(conn)
     except Exception as e:
         print(f"Error running pipeline: {e}")
         logger.exception(f"Error running pipeline: {e}")
