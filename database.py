@@ -9,7 +9,7 @@ from dotenv import load_dotenv
 from pinecone import Pinecone
 
 load_dotenv()
-logger = logging.getLogger("project-6")
+logger = logging.getLogger("logfiles/document_ingestion")
 
 def get_connection():
     try:
