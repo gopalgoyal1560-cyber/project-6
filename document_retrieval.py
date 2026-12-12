@@ -82,7 +82,7 @@ def build_context(results: list) -> str:
 
 
 if __name__ == "__main__":
-    question = " ".join(sys.argv[1:]) or input("Question: ")
+    question = input("Question: ")
     results = retrieve(question)
     if not results:
         print("No matching chunks found.")
